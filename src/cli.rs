@@ -97,7 +97,7 @@ pub enum StringCommand {
     },
     /// Output the set of input strings without repetitions, in order
     Distinct {
-        #[arg(short)]
+        #[arg(long, short)]
         /// Distinct entire lines, instead of individual words
         lines: bool,
     },
